@@ -1,13 +1,255 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#edece4"><title>Umbral — Casa del Olivo</title><meta name="description" content="Un estudio de arquitectura residencial. Recorre Casa del Olivo a través de su patio, su galería y la luz de la tarde. Proyecto conceptual de Zanix Studio."><link rel="stylesheet" href="umbral.css"><script src="umbral.js" defer></script></head>
-<body id="inicio"><a class="skip" href="#contenido">Saltar al contenido</a>
-<header><a class="brand" href="#inicio">Umbral<span>.</span></a><nav aria-label="Principal"><a href="#recorrido">Recorrido</a><a href="#proyectos">Ficha</a><a href="#estudio">Estudio</a></nav></header>
-<main id="contenido">
-  <section class="intro"><div class="copy"><p class="eyebrow">ARQUITECTURA RESIDENCIAL</p><h1>Casa del<br><em>Olivo.</em></h1><p>Una casa de una planta que encuentra su centro en la sombra de un árbol.</p><a class="solid" href="#recorrido">Recorrer la casa</a></div><figure><img src="patio.jpg" width="1672" height="941" alt="Un olivo enmarca el patio de piedra de una vivienda de una planta" fetchpriority="high"><figcaption><span>Casa del Olivo</span><span>Vista del patio</span></figcaption></figure></section>
-  <section class="journey" id="recorrido"><div class="section-head"><div><p class="eyebrow">EL RECORRIDO</p><h2>Habitar el patio.</h2></div><p>Tres momentos explican cómo se conectan la entrada, el patio y la sala.</p></div>
-    <div class="choices" role="group" aria-label="Vistas de la casa"><button aria-pressed="true" data-view="0">La llegada</button><button aria-pressed="false" data-view="1">La pausa</button><button aria-pressed="false" data-view="2">La luz</button></div>
-    <div class="spread" aria-live="polite"><img id="study-img" src="galeria.jpg" alt="Galería cubierta junto al patio" width="1536" height="1024" loading="lazy"><div><p class="eyebrow" id="stage">GALERÍA DE ENTRADA</p><h3 id="study-title">La llegada.</h3><p id="story">Desde el zaguán se ve el olivo antes que la sala. La galería da sombra al recorrido de entrada.</p></div></div>
-  </section>
-  <section class="spec" id="proyectos"><div><p class="eyebrow">FICHA DEL PROYECTO</p><h2>Casa del Olivo</h2><p>Vivienda conceptual de Umbral.</p></div><div><dl><div><dt>Entorno</dt><dd>Valle interior</dd></div><div><dt>Superficie</dt><dd>186 m²</dd></div><div><dt>Programa</dt><dd>Vivienda de una planta</dd></div></dl><details><summary>Leer la memoria del proyecto</summary><p>Una galería acompaña el giro desde la entrada hasta el patio. La madera marca los umbrales y la piedra continúa entre el interior y el exterior. Al oeste, una abertura deja pasar luz rasante hasta el muro mientras el estar queda en sombra.</p></details></div></section>
-  <section class="studio" id="estudio"><p class="eyebrow">EL ESTUDIO</p><h2>Dejar entrar la luz.</h2><p>Diseñamos casas e interiores a partir de la sombra de un árbol, la dirección del viento y la luz que cambia durante el día.</p></section>
-</main><footer><a class="brand" href="#inicio">Umbral<span>.</span></a><p>Estudio ficticio e imágenes conceptuales. Demo de <a href="https://zanixstudio.github.io/zanix-studio/#proyectos">Zanix Studio</a>.</p></footer></body></html>
+<html lang="es" data-type="service" data-radius="soft" data-buttons="solid" data-motion="quiet"><meta name="page-type" content="service"><meta name="site-kind" content="other"><meta name="description" content="Umbral, estudio ficticio de arquitectura residencial e interiores. Explora Casa del Olivo."><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#a6b3bc"><link rel="preconnect" href="https://images.unsplash.com"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="image" href="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" fetchpriority="high"><title>UMBRAL — Estudio de arquitectura</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#ece8df;color:#211f19;font:16px 'DM Sans',sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid #c87e54;outline-offset:5px}.hero{min-height:94svh;background:linear-gradient(180deg,#14130faa,transparent 45%,#14130f9c),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2200&q=85') center 55%/cover,#504639;color:#fff9ed;display:flex;flex-direction:column;justify-content:space-between;padding:28px 5vw}.top,.bottom{display:flex;align-items:center;justify-content:space-between;gap:20px}.top{border-bottom:1px solid #ffffff60;padding-bottom:20px}.brand{font-weight:600;letter-spacing:.22em}.label{font-size:11px;letter-spacing:.19em;text-transform:uppercase}.hero h1,h2{font:normal clamp(68px,13vw,200px)/.82 'Instrument Serif',Georgia,serif;letter-spacing:-.045em;margin:0}.hero h1{animation:enter 1s ease-out both}.hero h1 em{font-weight:normal}.hero .label{margin-bottom:24px}@keyframes enter{from{opacity:0;transform:translateY(36px)}}.intro,.work,footer{padding:100px 5vw}.intro{display:grid;grid-template-columns:1fr 2fr;gap:30px}.intro h2,footer h2{font-size:clamp(55px,8vw,125px)}.intro p{max-width:440px;line-height:1.7}.work{background:#d7cdbc}.work h2{font-size:clamp(58px,10vw,150px);margin:20px 0 30px}.project{display:block;width:100%;padding:0;border:0;cursor:pointer;background:#504639;overflow:hidden;color:white;text-align:left;position:relative}.project img{display:block;width:100%;height:clamp(340px,62vw,700px);object-fit:cover;transition:transform .7s}.project:hover img{transform:scale(1.035)}.project span{position:absolute;bottom:22px;right:22px;background:#ece8df;color:#211f19;padding:16px 22px;border-radius:40px}footer{background:#24231c;color:#f3eddf}footer a{display:inline-block;margin:30px 0;border-bottom:1px solid;padding-bottom:8px}dialog{border:0;background:#ece8df;color:#211f19;padding:0;width:min(760px,92vw);max-height:92svh}dialog::backdrop{background:#181611bb}dialog img{width:100%;max-height:45vh;object-fit:cover}dialog div{padding:30px}dialog h2{font-size:64px}dialog button{float:right;cursor:pointer;border:1px solid;background:transparent;padding:8px 12px;color:inherit}.reveal{animation:enter linear both;animation-timeline:view();animation-range:entry 0% cover 25%}@media(max-width:650px){.intro{grid-template-columns:1fr}.intro,.work,footer{padding:65px 5vw}.hero{min-height:90svh}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<style>
+.journey{position:relative;height:360svh;background:#24231c;color:#fff9ed}
+.scene{position:sticky;top:0;height:100svh;overflow:hidden;isolation:isolate}
+.frame{position:absolute;inset:0;background-color:#504639;background-size:cover;background-position:center;opacity:0;transform:scale(1.06)}
+.frame:first-child{opacity:1}
+.scene::after{content:"";position:absolute;inset:0;z-index:3;background:linear-gradient(180deg,#15140fa0,transparent 30%,#15140fb5);pointer-events:none}
+.scene-copy{position:absolute;inset:auto 5vw 13svh;z-index:4}
+.scene-copy h2{font-size:clamp(60px,12vw,170px)}
+.scene-copy p{margin:0 0 20px}
+.scene-nav{position:absolute;inset:5vh 5vw auto;z-index:4;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.scene-meter{position:absolute;inset:auto 5vw 6vh;height:2px;background:#fff5;z-index:4}
+.scene-meter i{display:block;height:100%;width:100%;background:#fff;transform-origin:left;transform:scaleX(0)}
+@media(prefers-reduced-motion:reduce){.journey{height:76svh}.scene{position:relative;height:100%}.scene-meter{display:none}}
+</style>
+<style>
+:root{--gutter:max(5vw,env(safe-area-inset-left),env(safe-area-inset-right))}
+.hero,.intro,.work,footer{padding-inline:var(--gutter)}
+.hero{padding-top:max(28px,env(safe-area-inset-top));padding-bottom:max(28px,env(safe-area-inset-bottom))}
+.scene-nav,.scene-meter{inset-inline:var(--gutter)}
+.scene-copy{inset-inline:var(--gutter)}
+h1,h2{text-wrap:balance;overflow-wrap:break-word}
+main,section{scroll-margin-top:1rem}
+a,button{touch-action:manipulation;-webkit-tap-highlight-color:#c87e5440}
+nav a,.bottom a,.scene-nav a,dialog button{display:inline-flex;align-items:center;min-height:44px}
+a:hover{text-decoration:underline;text-underline-offset:.27em}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px;box-shadow:0 0 0 6px #c87e54}
+.project:focus-visible{outline-offset:-7px}
+.project>span span{position:static;padding:0;background:none}
+dialog{overscroll-behavior:contain}
+dialog[open] button:hover{background:#24231c;color:#fff9ed}
+body:has(dialog[open]){overflow:hidden}
+.skip{position:fixed;inset:max(12px,env(safe-area-inset-top)) auto auto var(--gutter);z-index:10;transform:translateY(-150%);background:#fff9ed;color:#211f19;padding:12px 16px}
+.skip:focus{transform:none}
+@media(pointer:fine){html{overscroll-behavior:none}}
+@supports not (animation-timeline:view()){.reveal{animation:none}}
+</style>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&family=Source+Serif+4:wght@400&display=swap');
+:root{--paper:#a6b3bc;--surface:#b2bdc5;--ink:#1c1c1c;--accent:#2c3620;--title:'Source Serif 4',Georgia,serif;--body:'Libre Franklin',sans-serif;--gutter:max(clamp(24px,6vw,96px),env(safe-area-inset-left),env(safe-area-inset-right))}
+body{background:var(--paper);color:var(--ink);font-family:var(--body)}
+.hero{min-height:100svh;background:var(--paper);color:var(--ink);display:grid;grid-template-rows:auto 1fr;gap:clamp(24px,5vh,60px);padding-bottom:max(46px,env(safe-area-inset-bottom))}
+.top{border-color:#1c1c1c40;padding-bottom:10px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(22px,7vw,110px);align-items:stretch}
+.hero-copy{padding-top:clamp(0px,4vh,48px);animation:enter .75s ease-out both}
+.hero h1,h2{font-family:var(--title);line-height:1.02;letter-spacing:-.026em}
+.hero h1{font-size:clamp(48px,5.8vw,86px);animation:none}
+.hero-copy p{max-width:34ch;font-size:clamp(17px,1.5vw,21px);line-height:1.55;margin:24px 0 28px}
+.hero-action{display:inline-flex;gap:20px;align-items:center;min-height:46px;padding:10px 17px;background:var(--accent);color:#fff;border-radius:4px;transition:transform .2s}
+.hero-action:hover{transform:translateY(-2px)}
+.hero-action:active{transform:translateY(1px)}
+.hero-photo{display:block;width:100%;height:100%;min-height:300px;max-height:75svh;object-fit:cover;border-radius:6px;animation:enter .9s ease-out both}
+.intro,.work{min-height:100svh;align-content:center}
+.work{background:var(--surface)}
+.project{border-radius:6px}
+.project img{height:clamp(280px,48svh,620px);object-position:center}
+footer{background:var(--paper);color:var(--ink)}
+footer h2{font-size:clamp(36px,6vw,82px)}
+.credits{font-size:13px}
+@media(max-width:720px){.hero-grid{grid-template-columns:1fr;grid-template-rows:auto minmax(240px,1fr)}.hero-copy{padding-top:0}.hero-photo{min-height:240px;max-height:50svh}.hero h1{font-size:clamp(42px,10vw,65px)}.hero-copy p{margin:16px 0 18px}.hero{gap:24px;padding-bottom:24px}.scene-copy h2{font-size:clamp(48px,12vw,85px)}}
+@media(prefers-reduced-motion:no-preference){.project img{animation:develop linear both;animation-timeline:view();animation-range:entry 0% cover 28%}@keyframes develop{from{opacity:.4;scale:1.04}to{opacity:1;scale:1}}}
+@supports not (animation-timeline:view()){.project img{animation:none}}
+</style>
+<style>
+::selection{background:#2c3620;color:#fff9ed}
+html{scrollbar-color:#515c4a #b2bdc5}
+.hero-grid{align-items:center}
+.hero-copy{padding-top:0}
+.hero-photo{border-radius:2px}
+.intro{grid-template-columns:1fr;min-height:66svh;background:#c2ccd1}
+.intro>div{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:end;gap:clamp(28px,7vw,100px)}
+.intro p{margin:0;line-height:1.65}
+.intro h2,.work h2,.scene-copy h2{font-size:clamp(46px,8.5vw,96px);letter-spacing:-.03em}
+.work h2{margin:0 0 clamp(24px,4vw,56px)}
+.scene-nav{inset-block-start:max(5vh,env(safe-area-inset-top))}
+.scene-nav a{background:#24231c;color:#fff9ed;padding:0 14px;border-radius:2px}
+.scene-copy h2{display:inline-block;background:#24231c;color:#fff9ed;padding:.09em .22em .17em}
+.project>span{border-radius:3px;font-weight:600}
+footer{padding-block:clamp(48px,8vw,100px)}
+footer h2{font-size:clamp(36px,6vw,76px)}
+@media(max-width:720px){.hero-grid{align-items:stretch}.intro>div{grid-template-columns:1fr}.scene-copy{bottom:16svh}.scene-nav{gap:8px}.scene-nav a{font-size:13px}.hero-photo{max-height:44svh}}
+</style>
+<style>
+.journey{height:auto}
+.scene{display:none}
+.stills{display:grid;gap:clamp(28px,5vw,72px);max-width:1440px;margin:auto;padding:clamp(48px,8vw,100px) var(--gutter)}
+.stills h2{font-size:clamp(44px,7vw,96px)}
+.still{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(20px,5vw,72px);align-items:center}
+.still img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:#504639}
+.still h3,.case-body h3{font:400 clamp(28px,4vw,46px)/1.1 var(--title);margin:0 0 12px}
+.still p,.case-body p{line-height:1.65}
+.stills>.hero-action{justify-self:start;background:#ece8df;color:#211f19}
+@media(prefers-reduced-motion:no-preference){
+  .enhanced .journey{height:320svh}
+  .enhanced .scene{display:block}
+  .enhanced .stills{display:none}
+}
+.scene-nav{background:#24231c;padding:5px 5px 5px 15px;border-radius:2px}
+.case-open{font:inherit;min-height:44px;padding:8px 12px;background:#ece8df;color:#211f19;border:0;border-radius:2px;cursor:pointer}
+.case-open:hover{background:#fff9ed}
+.scene-copy h2{background:#24231c;color:#fff9ed}
+dialog{width:min(860px,94vw);max-height:90svh}
+dialog .case-toolbar{position:sticky;top:0;z-index:1;display:flex;justify-content:flex-end;background:#ece8df;padding:8px clamp(18px,4vw,48px);border-bottom:1px solid #211f1930}
+dialog .case-body{padding:clamp(20px,5vw,52px)}
+.case-body h2{font-size:clamp(42px,7.5vw,76px);margin:0 0 22px}
+.case-body figure{margin:0 0 30px}
+.case-body img{display:block;max-height:none;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;background:#b2bdc5}
+.case-body figcaption,.case-label,.signature{font-size:13px}
+.case-body figcaption{margin-top:8px}
+.case-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 32px;padding:16px 0;border-block:1px solid #211f1940}
+dialog .case-facts div{padding:0}
+.case-facts dt{font-size:13px;margin-bottom:6px}
+.case-facts dd{margin:0;font-weight:600}
+.case-body>p:last-child{max-width:62ch;margin-bottom:0}
+footer .credits a{display:inline;margin:0;padding:0}
+.signature{margin-top:24px}
+@media(max-width:720px){
+  .still{grid-template-columns:1fr}
+  .scene-copy{bottom:13svh}
+  .case-open{font-size:13px}
+  .case-facts{grid-template-columns:1fr}
+}
+</style>
+<body><a class="skip" href="#contenido">Saltar al contenido</a><header class="hero" id="inicio" data-enter>
+  <nav class="top" aria-label="Principal">
+    <a href="#inicio" class="brand" translate="no">UMBRAL</a>
+    <a href="#proyectos">Proyectos </a>
+  </nav>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <h1>Arquitectura<br>para vivir.</h1>
+      <p>Casas e interiores que se diseñan a partir de la luz, la sombra y el clima del lugar.</p>
+      <a class="hero-action" href="#recorrido">Explorar Casa del Olivo <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2v11m-4-4 4 4 4-4"/></svg></a>
+    </div>
+    <img class="hero-photo" width="1800" height="1200" fetchpriority="high" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Interior residencial con madera clara y luz natural">
+  </div>
+</header><main id="contenido" tabindex="-1"><section class="journey" id="recorrido" aria-label="Recorrido visual por Umbral">
+  <div class="scene">
+    <div class="frame" aria-hidden="true" style="background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=1800&amp;q=82')"></div>
+    <div class="frame" aria-hidden="true" style="background-image:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1800&amp;q=82')"></div>
+    <div class="frame" aria-hidden="true" style="background-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&amp;fit=crop&amp;w=1800&amp;q=82')"></div>
+    <div class="scene-nav"><span class="brand" translate="no">UMBRAL</span><button class="case-open" type="button" data-open-case aria-haspopup="dialog">Ver ficha del proyecto</button></div>
+    <div class="scene-copy"><h2>La llegada.</h2></div>
+    <div class="scene-meter" aria-hidden="true"><i></i></div>
+  </div>
+<div class="stills">
+  <h2>Casa del Olivo</h2>
+    <article class="still">
+    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=1800&amp;q=82" width="1800" height="1200" loading="lazy" alt="Interior de madera clara iluminado por una ventana">
+    <div><h3>La llegada</h3><p>Desde el umbral, el olivo señala el camino hacia la casa.</p></div>
+  </article>
+  <article class="still">
+    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1800&amp;q=82" width="1800" height="1200" loading="lazy" alt="Sala con asientos bajos y materiales de tonos cálidos">
+    <div><h3>La pausa</h3><p>El patio ofrece un lugar para sentarse a la sombra antes de entrar a la sala.</p></div>
+  </article>
+  <article class="still">
+    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&amp;fit=crop&amp;w=1800&amp;q=82" width="1800" height="1200" loading="lazy" alt="Interior residencial con luz lateral">
+    <div><h3>La luz</h3><p>Al caer la tarde, la luz roza el muro de la sala y revela la textura de la piedra.</p></div>
+  </article>
+  <a class="hero-action" href="#proyectos">Ver ficha del proyecto</a>
+</div></section><section class="intro" id="estudio"><div class="reveal"><h2>Dejar entrar<br>la luz.</h2><p>Diseñamos casas e interiores a partir de lo que ya existe en el lugar: la sombra de un árbol, la dirección del viento y la luz que cambia durante el día.</p></div></section>
+<section class="work" id="proyectos"><h2 class="reveal">Casa del Olivo</h2><button class="project" id="open" data-open-case aria-haspopup="dialog"><img width="1800" height="1200" loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85" alt="Sala de tonos cálidos con luz natural"><span>Abrir ficha del proyecto</span></button></section></main>
+<footer><p class="label">Umbral · Estudio ficticio</p><h2>Umbral Arquitectura</h2><a href="#inicio">Volver arriba</a><p class="credits">Fotografías de referencia de <a href="https://unsplash.com/">Unsplash</a>.</p><p class="signature">Demo conceptual de Zanix Studio</p></footer>
+<dialog id="case" aria-labelledby="case-title">
+  <form method="dialog" class="case-toolbar"><button type="submit">Cerrar ficha</button></form>
+  <div class="case-body">
+    <h2 id="case-title">Casa del Olivo</h2>
+    <figure>
+      <img width="1200" height="800" src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&amp;fit=crop&amp;w=1200&amp;q=82" alt="Interior residencial con luz natural y acabados claros">
+      <figcaption>Fotografía de referencia</figcaption>
+    </figure>
+    <p class="case-label">Datos ficticios del proyecto</p>
+    <dl class="case-facts">
+      <div><dt>Entorno</dt><dd>Valle interior</dd></div>
+      <div><dt>Superficie</dt><dd>186&nbsp;m²</dd></div>
+      <div><dt>Programa</dt><dd>Vivienda de una planta</dd></div>
+    </dl>
+    <h3>Un patio que orienta la casa</h3>
+    <p>Desde el zaguán se ve el olivo antes que la sala. El paso gira junto al patio, con una galería que mantiene la entrada a la sombra. Por la tarde, una abertura al oeste deja que la luz roce el muro de piedra de la sala. El relieve de la piedra se hace visible mientras la zona de estar queda en sombra.</p>
+  </div>
+</dialog><script>
+const project = document.querySelector('#case');
+let opener;
+document.querySelectorAll('[data-open-case]').forEach(button => {
+  button.addEventListener('click', () => {
+    opener = button;
+    project.showModal();
+    project.scrollTop = 0;
+    project.querySelector('button').focus({preventScroll: true});
+  });
+});
+project.addEventListener('close', () => {
+  const target = opener?.getClientRects().length ? opener : document.querySelector('#open');
+  target.focus({preventScroll: true});
+});
+document.documentElement.classList.add('enhanced');
+project.addEventListener('click', event => { if (event.target === project) project.close(); });
+</script>
+<script>
+const journey = document.querySelector('.journey');
+const frames = [...journey.querySelectorAll('.frame')];
+const chapter = journey.querySelector('h2');
+const meter = journey.querySelector('.scene-meter i');
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+const titles = ['La llegada.', 'La pausa.', 'La luz.'];
+const clamp = value => Math.min(1, Math.max(0, value));
+let scheduled = false;
+let start = 0;
+let distance = 0;
+function renderJourney() {
+  scheduled = false;
+
+  const progress = motion.matches || distance <= 0 ? 0 : clamp((window.scrollY - start) / distance);
+  const position = progress * 3;
+  const chapterIndex = Math.min(2, Math.floor(position));
+  frames.forEach((frame, index) => {
+    const fade = index === 0 ? 1 : clamp((position - index + .28) / .56);
+    frame.style.opacity = fade;
+    frame.style.transform = motion.matches ? 'none' : 'scale(' + (1.06 + clamp((position - index + .18) / 1.36) * .12) + ')';
+  });
+  const title = motion.matches ? 'Un recorrido por la casa.' : titles[chapterIndex];
+  if (chapter.textContent !== title) chapter.textContent = title;
+
+  meter.style.transform = 'scaleX(' + progress + ')';
+}
+function scheduleJourney() {
+  if (scheduled) return;
+  scheduled = true;
+  requestAnimationFrame(renderJourney);
+}
+addEventListener('scroll', scheduleJourney, {passive:true});
+function measureJourney() {
+  start = journey.getBoundingClientRect().top + window.scrollY;
+  distance = journey.offsetHeight - journey.firstElementChild.offsetHeight;
+  scheduleJourney();
+}
+addEventListener('resize', measureJourney);
+const layoutObserver = new ResizeObserver(measureJourney);
+layoutObserver.observe(document.body);
+layoutObserver.observe(journey);
+motion.addEventListener('change', measureJourney);
+measureJourney();
+renderJourney();
+</script>
+</body></html>
+
+
+
+
+
