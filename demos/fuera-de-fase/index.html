@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#131311">
+  <meta name="description" content="Fuera de Fase. Una sesión electrónica ficticia en San Pedro Sula. Escucha la mezcla y explora las tomas del estudio.">
+  <title>Fuera de Fase — Sesiones de madrugada</title>
+  <link rel="stylesheet" href="fase.css"><script defer src="fase.js"></script>
+</head>
+<body>
+  <a class="skip" href="#sesion">Saltar al contenido</a>
+  <header class="mast">
+    <a class="identity" href="#sesion" aria-label="Fuera de Fase, inicio"><span class="sigil" aria-hidden="true">F/F</span><span>SESIONES DE<br>MADRUGADA</span></a>
+    <nav aria-label="Sesión"><a href="#escenas">Escenas</a><a href="#pase">Pase de sesión</a></nav>
+    <button class="sound" id="sound" type="button" aria-pressed="false"><span class="levels" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="sound-label">Activar audio</span></button>
+  </header>
+  <main id="sesion">
+    <section class="hero" aria-labelledby="title">
+      <img class="cover" src="portada.jpg" alt="Cantante de perfil bajo un foco ámbar en un club oscuro" fetchpriority="high" width="1672" height="941">
+      <div class="film"><span><b aria-hidden="true"></b> SESIÓN EN VIVO</span><span>SPS, HONDURAS</span></div>
+      <div class="headline"><p class="credit">LÍA NORTE <i>×</i> ECO SUR</p><h1 id="title">FUERA<br>DE <em>FASE</em></h1>
+        <p class="lead">Una voz y un sintetizador cuando la ciudad baja el volumen.</p>
+        <a class="primary" href="#escenas"><span class="play-icon" aria-hidden="true"></span>Explorar la sesión</a>
+      </div>
+      <div class="footage"><span>FDF &nbsp;/&nbsp; VOL. 01</span><span class="ticks" aria-hidden="true"></span><span>STEREO &nbsp; HN</span></div>
+    </section>
+    <section class="archive" id="escenas" aria-labelledby="archive-title">
+      <div class="archive-top"><div><p class="kicker">HOJA DE CONTACTO</p><h2 id="archive-title">Tres escenas.</h2></div><p>De la prueba de sonido al último acorde. Abre una toma para recorrer la noche.</p></div>
+      <div class="strip">
+        <button class="shot" type="button" data-scene="0"><img src="cables.jpg" alt="Manos sobre los controles de un sintetizador" width="1160" height="773" loading="lazy"><span class="shot-meta">ANTES DEL SHOW <i>01 / 03</i></span><strong>Prueba de línea</strong></button>
+        <button class="shot" type="button" data-scene="1"><img src="portada.jpg" alt="Lía Norte frente al micrófono durante la sesión" width="1672" height="941" loading="lazy"><span class="shot-meta">EN ESCENA <i>02 / 03</i></span><strong>A media luz</strong></button>
+        <button class="shot" type="button" data-scene="2"><img src="sala.jpg" alt="La sala vista desde el público" width="1160" height="773" loading="lazy"><span class="shot-meta">CIERRE <i>03 / 03</i></span><strong>Último eco</strong></button>
+      </div>
+    </section>
+    <section class="pass" id="pase" aria-labelledby="pass-title">
+      <div class="ticket"><div class="ticket-head"><b>F/F</b><span>SAN PEDRO SULA · HN</span></div><div class="ticket-body"><p class="kicker">EDICIÓN DIGITAL</p><h2 id="pass-title">Pase de sesión.</h2><p>Guarda el cartel de esta noche como recuerdo.</p><a class="download" href="cartel.jpg" download="Fuera-de-Fase-cartel.jpg">Descargar cartel</a></div></div>
+    </section>
+  </main>
+  <footer><span>Una demo de <a href="https://zanixstudio.github.io/zanix-studio/#proyectos">Zanix Studio</a></span><span>Sesión y artistas ficticios.</span></footer>
+  <audio id="track" preload="none" loop src="madrugada.mp3"></audio><span class="sr" role="status" id="audio-status"></span>
+  <dialog id="viewer" aria-labelledby="scene-title" aria-describedby="scene-copy">
+    <div class="viewer-top"><span class="kicker" id="scene-index"></span><button id="close" autofocus type="button">Cerrar <span aria-hidden="true">×</span></button></div>
+    <div class="screen"><img id="still" alt=""></div>
+    <div class="viewer-foot"><div aria-live="polite"><h2 id="scene-title"></h2><p id="scene-copy"></p></div><div class="switch"><button id="prev" type="button">Anterior</button><button id="next" type="button">Siguiente</button></div></div>
+  </dialog>
+</body>
+</html>

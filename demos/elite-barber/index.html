@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="es-HN" data-type="place">
+<head>
+<meta charset="utf-8"><meta name="page-type" content="place"><meta name="site-kind" content="other"><meta name="page-kind" content="place">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Elite Barber Studio, barbería ficticia en Tegucigalpa. Explora cortes, arreglo de barba y una reserva simulada en esta demo de Zanix Studio.">
+<meta name="theme-color" content="#f4eee1">
+<meta property="og:title" content="Elite Barber Studio | Demo de Zanix Studio">
+<meta property="og:description" content="Explora esta barbería ficticia de Tegucigalpa y prueba una reserva simulada.">
+<title>Elite Barber Studio | Demo de barbería en Honduras</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgPHBhdGggZD0iTTI0IDIgNDYgMjQgMjQgNDYgMiAyNFoiIGZpbGw9IiMxOTE1MTEiIHN0cm9rZT0iI2U3YmE4MiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8cGF0aCBkPSJNMzEgMTRIMTd2MjBoMTRNMTcgMjRoMTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U3YmE4MiIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPg0K" type="image/svg+xml">
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #141210;
+  --panel: #201c18;
+  --ink: #fcf3e8;
+  --muted: #cbbfb2;
+  --gold: #e7ba82;
+  --line: #514337;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, h3, p, figure, dl, dd { margin: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, select { font: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid #ffd7a3; outline-offset: 5px; }
+[hidden] { display: none !important; }
+.skip { position: absolute; top: 12px; left: 12px; z-index: 5; background: var(--bg); padding: 10px 16px; transform: translateY(-160%); }
+.skip:focus { transform: none; }
+.wrap { width: min(1180px, 100% - 96px); margin-inline: auto; }
+.header { background: #151310; border-bottom: 1px solid var(--line); }
+.top, .footer { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.top { min-height: 78px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; line-height: 1; font: 700 23px Georgia, serif; letter-spacing: .14em; }
+.brand small { display: block; margin-top: 3px; font: 700 9px "Segoe UI", sans-serif; letter-spacing: .18em; }
+nav { display: flex; gap: clamp(18px, 4vw, 46px); font-size: .91rem; color: var(--muted); }
+nav a { padding-block: 10px; }
+nav a:hover, .text-link:hover { color: var(--gold); text-decoration: underline; }
+.outline, .button { display: inline-flex; align-items: center; justify-content: center; gap: 14px; min-height: 46px; padding: 10px 19px; font-weight: 750; font-size: .91rem; }
+.outline { border: 1px solid #91714e; color: var(--gold); }
+.button { border: 1px solid var(--gold); background: var(--gold); color: #20160d; }
+.button:hover { background: #f8d6aa; }
+.outline:hover { background: var(--panel); }
+.hero { position: relative; isolation: isolate; display: grid; align-items: center; min-height: 625px; border-bottom: 1px solid var(--line); background: #1c1510; }
+.hero-image, .hero::after { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; }
+.hero-image { object-fit: cover; object-position: 50% 43%; }
+.hero::after { content: ""; z-index: -1; background: linear-gradient(90deg, #14100efc, #14100eed 26%, #14100e89 52%, #14100e05 83%); }
+.hero-content { padding-block: 70px; }
+.label { color: var(--gold); font-size: .73rem; font-weight: 750; letter-spacing: .2em; }
+.label span { margin-inline: .35em; }
+h1, h2, h3 { font-family: Georgia, serif; font-weight: 400; line-height: 1.07; }
+h1 { margin-block: 19px 22px; font-size: clamp(3rem, 6.2vw, 6rem); letter-spacing: -.06em; }
+h1 em { color: var(--gold); font-weight: 400; }
+h2 { margin-top: 11px; font-size: clamp(2.3rem, 4.4vw, 4.2rem); letter-spacing: -.055em; }
+h3 { font-size: 1.56rem; }
+p, dt, dd { color: var(--muted); }
+.intro { max-width: 390px; font-size: 1.075rem; color: #f1e5d7; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 23px; margin-top: 28px; }
+.text-link { padding-block: 10px; font-size: .94rem; font-weight: 650; }
+.hint { font-size: .8rem; margin-top: 10px; }
+.section, .contact { padding-block: clamp(52px, 7.3vw, 108px); }
+.heading { display: flex; justify-content: space-between; align-items: end; gap: 14px 32px; margin-bottom: 30px; }
+.heading > p { max-width: 280px; font-size: .92rem; }
+.service-grid, .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.card { background: var(--panel); border: 1px solid var(--line); padding: clamp(20px, 3vw, 34px); display: flex; flex-direction: column; }
+.icon { color: var(--gold); font-size: 1.65rem; margin-bottom: 17px; }
+.card p { margin-block: 10px 26px; }
+.price { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 15px; border-top: 1px solid var(--line); }
+.price span { color: var(--muted); font-size: .88rem; }
+.price strong { color: var(--gold); font-size: 1.35rem; }
+.gallery-section, .contact { background: #1b1714; border-block: 1px solid var(--line); }
+.gallery figure { background: var(--panel); border: 1px solid var(--line); }
+.gallery img { width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; }
+figcaption { padding: 12px 15px; }
+.experience, .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(26px, 7vw, 100px); }
+.benefits { display: grid; gap: 20px; }
+.benefits div { border-left: 1px solid #91714e; padding-left: 18px; }
+.benefits p, .contact p:not(.label) { margin-top: 8px; }
+.contact .button { margin-top: 20px; }
+.contact dl { margin-block: 12px 22px; }
+.contact dl div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 14px; border-bottom: 1px solid var(--line); padding-block: 8px; }
+.footer { padding-block: 26px; font-size: .82rem; }
+dialog { width: min(470px, 100% - 32px); padding: 30px; background: var(--panel); color: var(--ink); border: 1px solid #91714e; }
+dialog::backdrop { background: #000c; }
+dialog h2 { font-size: 2.4rem; margin-bottom: 12px; }
+dialog .label { padding-right: 34px; }
+.dismiss { position: absolute; top: 11px; right: 11px; }
+.dismiss button { min-width: 44px; min-height: 44px; background: transparent; color: var(--ink); border: 1px solid var(--line); font-size: 1.4rem; }
+#booking-form { display: grid; gap: 10px; margin-top: 20px; }
+select { width: 100%; min-height: 44px; padding-inline: 10px; background: var(--bg); color: var(--ink); border: 1px solid #91714e; }
+#booking-result { margin-top: 16px; padding: 12px; border: 1px solid var(--line); background: var(--bg); }
+#booking-summary { color: var(--ink); }
+#message { margin: 6px 0 0; color: var(--muted); }
+#booking-status:not(:empty) { margin-top: 10px; font-size: .85rem; }
+@media (max-width: 760px) {
+  .wrap { width: calc(100% - 40px); }
+  .top { flex-wrap: wrap; gap: 4px 14px; padding-block: 13px 4px; }
+  .top nav { order: 2; flex-basis: 100%; }
+  .hero { min-height: 580px; align-items: end; }
+  .hero-image { object-position: 65% 35%; }
+  .hero::after { background: linear-gradient(0deg, #14100e 5%, #14100ef5 31%, #14100e85 65%, #14100e18 100%); }
+  .hero-content { padding-block: 160px 36px; }
+  .heading { align-items: start; flex-direction: column; }
+  .service-grid, .experience, .contact-grid { grid-template-columns: 1fr; }
+  .gallery { gap: 8px; }
+  figcaption { font-size: .78rem; padding: 7px; }
+  .footer { flex-wrap: wrap; }
+}
+@media (max-width: 380px) {
+  .wrap { width: calc(100% - 32px); }
+  .top-book { padding-inline: 11px; }
+}
+@media (max-width: 480px) {
+  .gallery { grid-template-columns: 1fr; gap: 14px; }
+  .gallery img { aspect-ratio: 5/4; }
+  figcaption { font-size: .92rem; padding: 10px 14px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+
+:root {
+  color-scheme: light;
+  --bg: #f4eee1;
+  --panel: #eee5d4;
+  --ink: #20291f;
+  --muted: #4e5142;
+  --gold: #754a31;
+  --line: #b8ac96;
+}
+.header { background: var(--bg); }
+.top { min-height: 76px; }
+.brand { letter-spacing: .08em; }
+.outline { color: var(--ink); border-color: var(--line); }
+.button { background: #294034; border-color: #294034; color: #fff9ee; }
+.button:hover { background: #3e5948; }
+.button, .outline { transition: transform .18s, background-color .18s; }
+.button:hover, .outline:hover { transform: translateY(-2px); }
+.button:active, .outline:active { transform: translateY(1px); }
+:focus-visible { outline-color: #8b4a2e; }
+.hero { grid-template-columns: 1fr 1fr; min-height: calc(100svh - 77px); background: var(--bg); }
+.hero::after { content: none; }
+.hero-image { position: relative; inset: auto; grid-area: 1 / 2; z-index: 0; object-position: 70% center; min-height: 580px; }
+.hero-content { grid-area: 1 / 1; width: 100%; padding: 70px clamp(28px,5vw,82px); }
+h1, h2, h3 { font-family: "Baskervville", "Baskerville", Georgia, serif; }
+h1 { font-size: clamp(3rem,5.75vw,6.4rem); }
+.intro { color: var(--muted); }
+.service-grid { grid-template-columns: 1fr; gap: 0; border-top: 1px solid var(--line); }
+.card { padding: 24px 0; background: transparent; border: 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1.25fr minmax(118px,.55fr); align-items: center; gap: 12px 28px; }
+.card p { margin: 0; }
+.price { border: 0; padding: 0; margin: 0; }
+.gallery-section { background: var(--panel); }
+.gallery { grid-template-columns: 1.35fr 1fr 1fr; align-items: end; }
+.gallery figure { overflow: hidden; border: 0; }
+.gallery img { aspect-ratio: 1; transition: transform .35s; }
+.gallery figure:first-child img { aspect-ratio: 5/6; }
+.gallery figure:hover img { transform: scale(1.025); }
+.contact { background: #294034; color: #fff9ee; }
+.contact p, .contact dt, .contact dd { color: #f4eee1; }
+.contact .label { color: #f4eee1; }
+.contact .button { color: #20291f; background: #f4eee1; }
+.contact .button:hover { background: #fff9ee; }
+.contact :focus-visible { outline-color: #fff9ee; }
+.contact h2 { font-size: clamp(3rem,7vw,6.5rem); }
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; min-height: 0; }
+  .hero-content { grid-area: 1 / 1; padding: 50px 20px 32px; }
+  .hero-image { grid-area: 2 / 1; min-height: 0; height: clamp(260px,65vw,470px); }
+  .card { grid-template-columns: 1fr; gap: 8px; }
+  .gallery { grid-template-columns: 1fr 1fr; }
+  .gallery figure:first-child { grid-column: 1 / -1; }
+  .gallery figure:first-child img { aspect-ratio: 5/4; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-enter] { animation: enter .55s ease-out both; }
+  @keyframes enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+}
+
+
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-enter { animation: scroll-enter .62s cubic-bezier(.2,.65,.3,1) both; animation-delay: var(--scroll-delay, 0ms); }
+  @keyframes scroll-enter {
+    from { opacity: .25; transform: translateY(22px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+.service-book { justify-self: start; color: var(--gold); text-decoration: underline; text-underline-offset: .2em; display: inline-flex; align-items: center; gap: .5em; min-height: 44px; }
+@media (min-width: 1000px) {
+  .card { grid-template-columns: 1fr 1.2fr minmax(102px,.55fr) auto; }
+}
+@media (max-width: 760px) {
+  .top-book { font-size: .78rem; padding-inline: 8px; gap: 5px; }
+  .top .brand { font-size: 19px; gap: 6px; }
+  .top .brand img { width: 30px; height: 30px; }
+  .hero-content { padding-block: 29px 24px; }
+  .hero h1 { font-size: clamp(2.55rem, 10vw, 4rem); margin-block: 12px; }
+  .hero .actions { margin-top: 16px; gap: 4px 14px; }
+  .hero-image { object-position: 67% 45%; }
+}
+@media (max-width: 380px) {
+  .top-book { white-space: nowrap; }
+}
+
+@media (min-width: 761px) and (max-width: 999px) {
+  .card { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 24px; }
+  .card h3 { grid-area: 1 / 1; }
+  .card p { grid-area: 2 / 1; }
+  .card .price { grid-area: 1 / 2; }
+  .card .service-book { grid-area: 2 / 2; }
+}
+</style>
+
+<link rel="stylesheet" href="elite.css"></head>
+<body id="inicio">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="header">
+  <div class="wrap top">
+    <a class="brand" href="#inicio"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgPHBhdGggZD0iTTI0IDIgNDYgMjQgMjQgNDYgMiAyNFoiIGZpbGw9IiMxOTE1MTEiIHN0cm9rZT0iI2U3YmE4MiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8cGF0aCBkPSJNMzEgMTRIMTd2MjBoMTRNMTcgMjRoMTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U3YmE4MiIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPg0K" width="39" height="39" alt=""><span>ELITE<small>BARBER STUDIO</small></span></a>
+    <nav aria-label="Principal"><a href="#servicios">Servicios</a><a href="#galeria">Galería</a><a href="#contacto">Visítanos</a></nav>
+    <a class="outline top-book" href="#reservas" data-book>Probar reserva <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="contenido" tabindex="-1">
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="hero-image" src="portada.jpg" alt="" fetchpriority="high">
+    <div class="wrap hero-content">
+      <p class="label">BARBERÍA POR CITA <span> / </span> TEGUCIGALPA</p>
+      <h1 id="hero-title">El corte<br><em>es tuyo.</em></h1>
+      <p class="intro">Tijera, máquina y navaja. Elige tu servicio y prueba cómo pedir tu cita.</p>
+      <div class="actions"><a class="button" href="#servicios">Ver servicios y precios</a><a class="text-link" href="#galeria">Explorar la galería</a></div>
+      <p class="hint">Barbería ficticia · Demo de Zanix Studio</p>
+    </div>
+  </section>
+  <section class="section wrap" id="servicios">
+    <div class="heading"><div><p class="label">SERVICIOS</p><h2>Elige tu servicio.</h2></div><p>Menú de demostración · Precios ficticios en lempiras (HNL).</p></div>
+    <div class="service-grid">
+      <article class="card"><h3>Corte de autor</h3><p>Corte a tijera o máquina, con acabado y peinado según tu estilo.</p><div class="price"><span>35 min</span><strong>L 350</strong></div><a class="service-book" href="#reservas" data-book data-service="Corte de autor" aria-label="Elegir este servicio: Corte de autor">Probar reserva</a></article>
+      <article class="card"><h3>Perfilado de barba</h3><p>Definición de contornos y acabado con toalla caliente.</p><div class="price"><span>25 min</span><strong>L 250</strong></div><a class="service-book" href="#reservas" data-book data-service="Perfilado de barba" aria-label="Elegir este servicio: Perfilado de barba">Probar reserva</a></article>
+      <article class="card"><h3>Corte + barba</h3><p>Corte personalizado y perfilado de barba en una sola cita.</p><div class="price"><span>55 min</span><strong>L 550</strong></div><a class="service-book" href="#reservas" data-book data-service="Corte + barba" aria-label="Elegir este servicio: Corte + barba">Probar reserva</a></article>
+    </div>
+  </section>
+  <section class="section gallery-section" id="galeria">
+    <div class="wrap">
+      <div class="heading"><div><p class="label">GALERÍA</p><h2>Cortes y acabados.</h2></div><p>Imágenes ilustrativas generadas para esta demo.</p></div>
+      <div class="gallery">
+        <figure><img src="degradado.jpg" width="724" height="724" loading="lazy" alt="Perfil de un corte con degradado en los laterales"><figcaption>Degradado lateral</figcaption></figure>
+        <figure><img src="barba.jpg" width="724" height="724" loading="lazy" alt="Perfil de un hombre con barba de contornos definidos"><figcaption>Perfilado de barba</figcaption></figure>
+        <figure><img src="estudio.jpg" width="724" height="724" loading="lazy" alt="Sillón de cuero en un estudio con luz cálida"><figcaption>El estudio</figcaption></figure>
+      </div>
+    </div>
+  </section>
+  
+  <section class="contact" id="contacto">
+    <div class="wrap contact-grid">
+      <div id="reservas"><p class="label">VISITA Y RESERVA</p><h2>Prepara tu visita.</h2><p>Prueba cómo se vería una reserva por WhatsApp en el sitio de la barbería.</p><button class="button" type="button" data-book hidden>Simular cita por WhatsApp</button><p class="hint">Demo interactiva. Puedes ver el mensaje de ejemplo.</p></div>
+      <div><h3>Horarios de ejemplo</h3><dl><div><dt>Martes a viernes</dt><dd>10:00 a. m. – 7:00 p. m.</dd></div><div><dt>Sábado</dt><dd>9:00 a. m. – 6:00 p. m.</dd></div><div><dt>Domingo y lunes</dt><dd>Cerrado</dd></div></dl><h3>Ubicación ficticia</h3><p>Pasaje del Roble<br>Tegucigalpa, Honduras</p></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap footer"><a class="brand" href="#inicio"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+CiAgPHBhdGggZD0iTTI0IDIgNDYgMjQgMjQgNDYgMiAyNFoiIGZpbGw9IiMxOTE1MTEiIHN0cm9rZT0iI2U3YmE4MiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8cGF0aCBkPSJNMzEgMTRIMTd2MjBoMTRNMTcgMjRoMTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U3YmE4MiIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPg0K" width="32" height="32" alt=""><span>ELITE<small>BARBER STUDIO</small></span></a><p>Demo de <a href="https://zanixstudio.github.io/zanix-studio/#proyectos">Zanix Studio</a></p></footer>
+<dialog id="booking" aria-labelledby="booking-title" aria-describedby="booking-note">
+  <form method="dialog" class="dismiss"><button aria-label="Cerrar ventana" type="submit">×</button></form>
+  <p class="label">WHATSAPP · SIMULACIÓN</p>
+  <h2 id="booking-title">Reserva de ejemplo</h2>
+  <p id="booking-note">Selecciona un servicio y genera un mensaje de ejemplo para consultar disponibilidad.</p>
+  <form id="booking-form">
+    <label for="service">Servicio</label>
+    <select id="service" autofocus></select>
+    <button class="button" type="submit">Ver mensaje de ejemplo</button>
+  </form>
+  <div id="booking-result" hidden>
+    <p><strong id="booking-summary"></strong></p>
+    <blockquote id="message"></blockquote>
+  </div>
+  <p id="booking-status" role="status" aria-atomic="true"></p>
+</dialog>
+<script>
+const booking = document.querySelector("#booking");
+const serviceSelect = document.querySelector("#service");
+const message = document.querySelector("#message");
+const result = document.querySelector("#booking-result");
+const summary = document.querySelector("#booking-summary");
+const status = document.querySelector("#booking-status");
+const services = new Map();
+const triggers = document.querySelectorAll("[data-book]");
+
+for (const card of document.querySelectorAll(".service-grid .card")) {
+  const name = card.querySelector("h3").textContent.trim();
+  const duration = card.querySelector(".price span").textContent.trim();
+  const price = card.querySelector(".price strong").textContent.trim();
+  services.set(name, [name, duration, price].join(" · "));
+  serviceSelect.add(new Option(name));
+}
+
+function renderBookingExample() {
+  const name = serviceSelect.value;
+  summary.textContent = services.get(name);
+  message.textContent = `Hola, Elite Barber Studio. Me gustaría reservar el servicio de ${name}. ¿Qué horarios tienen disponibles?`;
+  result.hidden = false;
+  status.textContent = "Mensaje de ejemplo listo. La demo no envía mensajes";
+}
+
+let bookingTrigger;
+
+if (typeof booking.showModal === "function") {
+  for (const trigger of triggers) {
+    trigger.hidden = false;
+    trigger.addEventListener("click", (event) => {
+      event.preventDefault();
+      result.hidden = true;
+      status.textContent = "";
+      bookingTrigger = trigger;
+      serviceSelect.value = trigger.dataset.service || serviceSelect.options[0].value;
+      booking.showModal();
+    });
+  }
+}
+
+booking.addEventListener("close", () => bookingTrigger?.focus());
+
+document.querySelector("#booking-form").addEventListener("submit", (event) => {
+  event.preventDefault();
+  renderBookingExample();
+});
+
+
+serviceSelect.addEventListener("change", () => {
+  if (!result.hidden) renderBookingExample();
+});
+
+if ("IntersectionObserver" in window && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add("scroll-enter");
+      observer.unobserve(entry.target);
+    }
+  }, { threshold: 0.12 });
+
+  const groups = document.querySelectorAll(".heading, .service-grid, .gallery, .experience, .contact-grid");
+  for (const group of groups) {
+    const targets = group.matches(".heading") ? [group] : [...group.children];
+    targets.forEach((target, index) => {
+      target.style.setProperty("--scroll-delay", Math.min(index * 85, 170) + "ms");
+      observer.observe(target);
+    });
+  }
+}
+</script>
+</body>
+</html>
+
+
